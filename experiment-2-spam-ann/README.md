@@ -28,4 +28,4 @@ Run on the real dataset, then paste your numbers here (graphs are saved in `resu
 
 | Accuracy | Precision | Recall | F1 |
 |---|---|---|---|
-| ___ % | ___ % | ___ % | ___ % |
+|  98.57% |  97.17% | 91.96% | 94.50% |
